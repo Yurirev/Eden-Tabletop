@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=godot,windows,discord," alt="Godot, Windows, Discord," />
+    <img src="https://skillicons.dev/icons?i=godot,windows,discord" alt="Godot, Windows, Discord" />
   </a>
 </p>
 
@@ -28,7 +28,7 @@
 
 - **Construtor**: salas, paredes, portas e janelas que abrem, andares, subsolo, alçapões, telhados, escadas, muros, portões, sacadas, varandas e estilo japonês.
 - **Biblioteca de assets**: mais de 200 objetos próprios e downloads gratuitos do Poly Haven e do Kenney.
-- **Tokens**: até 9 variações por personagem, imagem de costas, personagem caído, caso não tenha o token caído, o token atual deita no chão e GIF animado.
+- **Tokens**: até 9 variações por personagem, imagem de costas, personagem caído (se não houver um token caído, o token atual deita no chão) e GIF animado.
 - **Câmeras**: tática, 1ª pessoa e modo cinema.
 - **Clima e tempo**: horário do dia, chuva, tempestade, neve e neblina.
 - **Documentos**: PDFs e imagens que viram folhas na mesa, com leitor.
@@ -37,8 +37,13 @@
 
 ### Planos
 
-- [ ] **Multiplayer**: o mestre abre a sala no próprio PC, sem servidores, e os jogadores assistem à câmera dele com a tela limpa, como num filme.
+- [ ] **Multiplayer**: o Mestre abre a sala no próprio PC, sem servidores, e os jogadores assistem à câmera dele com a tela limpa, como num filme.
 - [ ] **Construtor livre**: modelar mapas com blocos e pintar.
+- [ ] **Documento**: melhorar o sistema de documentos, atualmente os documentos flutuam, pretendo fazer com que os documentos fiquem sobre as superfícies, deitados.
+
+</td>
+</tr>
+</table>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:c9a227,100:0d1117&height=2" alt="" />
 
